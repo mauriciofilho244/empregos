@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Lista de vagas de emprego no Brasil">
+    <title>Vagas de Emprego - Empregos Brasil</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Empregos Brasil</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="vagas.html">Vagas de Emprego</a></li>
+                <li><a href="cadastro.html">Cadastrar Currículo</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="filtro">
+            <h2>Filtrar Vagas</h2>
+            <select id="localidade" onchange="filtrarVagas()">
+                <option value="">Escolha a Localidade</option>
+                <option value="São Paulo">São Paulo</option>
+                <option value="Rio de Janeiro">Rio de Janeiro</option>
+                <option value="Belo Horizonte">Belo Horizonte</option>
+            </select>
+
+            <select id="area" onchange="filtrarVagas()">
+                <option value="">Escolha a Área</option>
+                <option value="TI">TI</option>
+                <option value="Administração">Administração</option>
+                <option value="Vendas">Vendas</option>
+            </select>
+        </section>
+
+        <section class="vagas-lista" id="vagas-lista">
+            <div class="vaga" data-localidade="São Paulo" data-area="TI">
+                <h3>Analista de TI</h3>
+                <p>Empresa: Tech Solutions</p>
+                <p>Local: São Paulo, SP</p>
+                <a href="#">Ver Detalhes</a>
+            </div>
+            <div class="vaga" data-localidade="Rio de Janeiro" data-area="Administração">
+                <h3>Assistente Administrativo</h3>
+                <p>Empresa: Supermercado Boa Praça</p>
+                <p>Local: Rio de Janeiro, RJ</p>
+                <a href="#">Ver Detalhes</a>
+            </div>
+            <div class="vaga" data-localidade="Belo Horizonte" data-area="Vendas">
+                <h3>Vendedor Externo</h3>
+                <p>Empresa: Vendas Express</p>
+                <p>Local: Belo Horizonte, MG</p>
+                <a href="#">Ver Detalhes</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Empregos Brasil. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
